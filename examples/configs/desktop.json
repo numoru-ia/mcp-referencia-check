@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "filesystem": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-filesystem@2026.8.31", "/Users/demo/Projects"]
+    },
+    "git": {
+      "command": "uvx",
+      "args": ["mcp-server-git==2026.11.27", "--repository", "/Users/demo/Projects/demo-repo"]
+    },
+    "memory": {
+      "command": "npx",
+      "args": ["-y", "@modelcontextprotocol/server-memory@2.2.3"]
+    }
+  }
+}

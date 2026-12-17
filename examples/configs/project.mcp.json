@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "fetch": { "command": "uvx", "args": ["mcp-server-fetch"] },
+    "time": { "command": "uvx", "args": ["mcp-server-time"] },
+    "internal-tools": { "command": "node", "args": ["./tools/server.js"] }
+  }
+}
